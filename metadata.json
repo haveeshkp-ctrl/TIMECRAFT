@@ -1,0 +1,6 @@
+{
+  "name": "TIMECRAFT – Ancient Poompuhar 3D Reconstruction",
+  "description": "TIMECRAFT – AI-powered 2D historical exploration platform across South India's Sangam, Pallava, Chola, Pandya, Vijayanagara, and Nayak heritage sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
